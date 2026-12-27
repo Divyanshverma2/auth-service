@@ -11,5 +11,5 @@ user:
 
 
 jwt:
-  secret: R9P4zGQkN8w9Z4s8f1xH2bKZPq9nFQX5RrQ8sM1eX2A=
+  secret: ${JWT_SECRET:dXBncmlldmFuY2UtZ2F0ZXdheS1zZWNyZXQta2V5LW11c3QtYmUtYXQtbGVhc3QtMzItYnl0ZXM=}
   expiration: 3600000 # 1 hour
